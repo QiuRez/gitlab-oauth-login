@@ -25,10 +25,10 @@ Simple MantisBT plugin for automatic user creation and login via GitLab OAuth.
 Add to config/config_inc.php:
 
 # GitLab OAuth Settings
-$g_plugin_gitlab_api_token = '<application-id>';
-$g_plugin_gitlab_secret_token = '<secret-token>';
-$g_plugin_redirect_url = 'https://your-mantis-site.com/plugin.php?page=GitLabOAuth/OAuthCallback';
-$g_plugin_gitlab_url = 'https://gitlab.com';  # or your GitLab instance URL
+- $g_plugin_gitlab_api_token = '<application-id>';
+- $g_plugin_gitlab_secret_token = '<secret-token>';
+- $g_plugin_redirect_url = 'https://your-mantis-site.com/plugin.php?page=GitLabOAuth/OAuthCallback';
+- $g_plugin_gitlab_url = 'https://gitlab.com';  # or your GitLab instance URL
 
 ### 3. Plugin Activation
 1. Go to Manage → GitLabOAuth in MantisBT
