@@ -45,7 +45,7 @@ if (!empty($tokenData)) {
                 $userData['username'],
                 $password,
                 $userData['email'] ?? '',
-                defined('DEVELOPER'),
+                constant('DEVELOPER'),
                 false,
                 true,
                 $userData['name']

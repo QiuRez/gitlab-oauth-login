@@ -1,7 +1,6 @@
 <?php
 $currentUrl = $_SERVER['REQUEST_URI'];
-$authPages = [defined('AUTH_PAGE_USERNAME'), 'signup_page.php'];
-
+$authPages = [constant('AUTH_PAGE_USERNAME'), 'signup_page.php'];
 if (in_array(basename($currentUrl), $authPages)) :
 ?>
 
